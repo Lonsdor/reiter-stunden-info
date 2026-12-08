@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REITER Stunden – Arbeitszeit-App</title>
+<style>
+ body { font-family: system-ui, Arial, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 18px 48px; color: #1a1a1a; line-height: 1.55; }
+ h1 { color: #0D2A8A; margin-bottom: 4px; }
+ h2 { color: #0D2A8A; margin-top: 32px; font-size: 1.2em; }
+ .unter { color: #555; margin-top: 0; }
+ a { color: #1565C0; }
+ .kasten { background: #EEF2F7; border-radius: 10px; padding: 12px 16px; }
+ footer { margin-top: 40px; font-size: .85em; color: #666; }
+</style>
+</head>
+<body>
+<h1>REITER Stunden</h1>
+<p class="unter">Android-App zum Aufzeichnen der eigenen Arbeitszeit</p>
+
+<p>Mit der App trägt man Arbeitsbeginn, Arbeitsende, Pausen, Urlaub, Krankenstand und Zeitausgleich am Handy ein.
+Sie rechnet Überstunden und Resturlaub aus und druckt die Monatsliste („Arbeitszeitaufzeichnungen“) auf A4.</p>
+
+<h2 id="datenschutz">Datenschutzerklärung</h2>
+<div class="kasten">
+<p><b>Kurz:</b> Deine Daten gehören dir. Sie bleiben auf deinem Handy und – nur wenn du es willst – in deinem eigenen Google Drive. Niemand sonst bekommt sie.</p>
+</div>
+
+<h3>Welche Daten die App speichert</h3>
+<ul>
+ <li>Deine Einträge (Datum, Kommen/Gehen, Pausen, Urlaub, Krankenstand, Zeitausgleich, Notizen).</li>
+ <li>Deine Einstellungen (Name für den Ausdruck, Eintrittsdatum, Arbeitszeiten, Urlaubsanspruch, Name des Arbeits-WLANs).</li>
+</ul>
+<p>Diese Daten werden auf deinem Handy gespeichert.</p>
+
+<h3>Sicherung in Google Drive (freiwillig)</h3>
+<p>Wenn du dich in der App mit „Mit Google anmelden“ anmeldest, legt die App in <b>deinem eigenen Google Drive</b> eine einzige Datei
+„REITER-Stunden-Sicherung.json“ an und aktualisiert sie nach Änderungen. So bekommst du deine Daten nach einem Handywechsel zurück.</p>
+<ul>
+ <li>Die App verwendet dafür die Berechtigung <code>drive.file</code>: Sie kann <b>nur Dateien sehen und ändern, die sie selbst angelegt hat</b> –
+   keine anderen Dateien, Fotos oder E-Mails.</li>
+ <li>Die E-Mail-Adresse deines Google-Kontos wird nur angezeigt, damit du siehst, mit welchem Konto du angemeldet bist.</li>
+ <li>Die Daten gehen direkt vom Handy zu Google. Es gibt <b>keinen eigenen Server</b>; der Entwickler und andere Benutzer der App haben
+   <b>keinen Zugriff</b> auf deine Daten.</li>
+ <li>Abmelden kannst du jederzeit in der App (⚙ Einstellungen) oder unter
+   <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Die Sicherungsdatei kannst du in Google Drive selbst löschen.</li>
+</ul>
+
+<h3>Standort / WLAN</h3>
+<p>Für die Erinnerung „Kommen/Gehen speichern?“ liest die App den Namen des verbundenen WLANs. Android verlangt dafür die Standort-Berechtigung.
+Der Standort selbst wird weder gespeichert noch übertragen.</p>
+
+<h3>Weitergabe, Werbung, Analyse</h3>
+<p>Keine. Die App enthält keine Werbung, keine Analyse- oder Tracking-Dienste und gibt keine Daten an Dritte weiter.
+Die Verwendung von Daten aus Google-APIs hält sich an die
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use).</p>
+
+<h3>Löschen</h3>
+<p>App deinstallieren löscht die Daten am Handy. Die Sicherung im Google Drive löschst du dort selbst.</p>
+
+<h2 id="nutzung">Nutzungsbedingungen</h2>
+<p>Die App ist kostenlos und wird ohne Gewähr bereitgestellt. Für die Richtigkeit der eingetragenen Zeiten ist jeder Benutzer selbst verantwortlich.</p>
+
+<footer>Stand: Dezember 2026 · Kontakt: über <a href="https://github.com/Lonsdor">github.com/Lonsdor</a></footer>
+</body>
+</html>
